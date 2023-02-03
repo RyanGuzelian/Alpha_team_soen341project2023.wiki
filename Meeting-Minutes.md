@@ -16,12 +16,11 @@ Meeting Minutes Template: [Meeting Template](#meeting-template)
 ## Roll Call
 | Team Member | Role | Attendance | 
 | ------------------- | ------------------- |  ------------------- | 
-|  | Minute Taker | Present | 
-|  | Attendee | Present |  
-|  | Attendee | Present |  
-|  | Attendee | Present |  
-|  | Attendee | Present |  
-|  | Attendee | Present |  
+| Mansi G.| Minute Taker | Present | 
+| Ryan G. | Attendee | Present |  
+| Ruawei L.| Attendee | Present |  
+| Cristian G. | Attendee | Present |  
+| Grecia O. | Attendee | Present |  
 
 ## Round Table
 * Created GitHub repository for the project and added team members, professor and TA
@@ -35,7 +34,7 @@ Meeting Minutes Template: [Meeting Template](#meeting-template)
 | ------------------- | ------------------- |  ------------------- | 
 | Carry out research on Agile methodologies | All members | Feb. 02 | 
 | Write additional user stories | All members | Feb. 02 | 
-| Set agile project board |  | Feb. 02 | 
+| Set agile project board | Ryan G. | Feb. 02 | 
 		
 ## Retrospective
 **What was successful so far?**
@@ -60,7 +59,7 @@ Meeting Minutes Template: [Meeting Template](#meeting-template)
 | ------------------- | ------------------- |  ------------------- | 
 | Carry out research on Agile methodologies | All members | Feb. 02 | 
 | Write additional user stories | All members | Feb. 02 | 
-| Set agile project board |  | Feb. 02 | 
+| Set agile project board | Ryan G. | Feb. 02 | 
 		
 ## Retrospective
 **What was successful so far?**
