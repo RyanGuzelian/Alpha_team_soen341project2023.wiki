@@ -10,7 +10,7 @@ The purpose of this page is to keep track of our team interactions.
 * [Alpha_Sprint1_Meeting1_MeetingDate_Jan27](#alpha_sprint1_meeting1_meetingdate_jan27)
 * [Alpha_Sprint1_Meeting2_MeetingDate_Feb02](#alpha_sprint1_meeting2_meetingdate_feb02)
 
-Meeting Minutes Template: [Meeting Template](#meeting-template)
+Meeting Minutes Template: [Meeting Minutes Template](#meeting-minutes-template)
 
 # Alpha_Sprint1_Meeting1_MeetingDate_Jan27
 ## Roll Call
@@ -32,21 +32,19 @@ Meeting Minutes Template: [Meeting Template](#meeting-template)
 ## Action Items
 | Items | Assignee | Due date | 
 | ------------------- | ------------------- |  ------------------- | 
-| Carry out research on Agile methodologies | All members | Feb. 02 | 
-| Write additional user stories | All members | Feb. 02 | 
-| Set agile project board | Ryan G. | Feb. 02 | 
+| Carry out research on Agile methodologies | All members | Jan. 31 | 
+| Write additional user stories | All members | Jan. 31 | 
+| Create agile project board | Ryan G. | Feb. 02 | 
 		
 ## Retrospective
 **What was successful so far?**
 * All team members are equally engaged in the project
-* Efficient planning and time management 
 
 **What can be improved?**
 * Further discussion regarding how to organize all issues is needed. Long-term consideration need to be taken into account
 
 
 # Alpha_Sprint1_Meeting2_MeetingDate_Feb02
-
 ## Round Table
 * Added more user stories
 * Added a few tasks for Sprint 2
@@ -56,11 +54,14 @@ Meeting Minutes Template: [Meeting Template](#meeting-template)
 ## Action Items
 | Items | Assignee | Due date | 
 | ------------------- | ------------------- |  ------------------- | 
-| Write additional user stories | All members | Feb. 02 | 
+| Revise task breakdown | All members | Feb. 03 | 
 		
 ## Retrospective
 **What was successful so far?**
-* All team members are equally engaged in the project
+* Efficient planning and time management 
 
 **What can be improved?**
-* ...
+* Implementing a naming convention (for user stories, tasks, etc.) could be beneficial for the team
+
+
+# Meeting Minutes Template
