@@ -1,22 +1,80 @@
-Meeting #1- Jan 27
+The purpose of this page is to keep track of our team interactions. 
 
-Attendees- everyone
+**Meeting Agenda**
+* **Roll Call**: attendance is taken
+* **Round Table**: discussing and working on issues as group, taking decisions, and monitoring project progress 
+* **Action Items**: assigning tasks to be completed by the following week
+* **Retrospective**: reflecting and pointing out process improvements
 
-Purpose: Discussion regarding github repository
+**Meeting Log**
+* [Alpha_Sprint1_Meeting1_MeetingDate_Jan27](#alpha_sprint1_meeting1_meetingdate_jan27)
+* [Alpha_Sprint1_Meeting2_MeetingDate_Feb02](#alpha_sprint1_meeting2_meetingdate_feb02)
 
-Action: 
-1. Created Github repository for the project and added team members, professor and TA
-2. Selected team/repository name (Alpha Team)
-3. Created Readme for the description of the project
-4. Settled on technologies to be used (react, node js)
-5. Created user stories as issues for our core features
+Meeting Minutes Template: [Meeting Template](#meeting-template)
 
-testt
+# Alpha_Sprint1_Meeting1_MeetingDate_Jan27
+## Roll Call
+| Team Member | Role | Attendance | 
+| ------------------- | ------------------- |  ------------------- | 
+|  | Minute Taker | Present | 
+|  | Attendee | Present |  
+|  | Attendee | Present |  
+|  | Attendee | Present |  
+|  | Attendee | Present |  
+|  | Attendee | Present |  
+
+## Round Table
+* Created GitHub repository for the project and added team members, professor and TA
+* Selected team/repository name (Alpha)
+* Created first draft of the README.md for the description of the project
+* Chose the MERN stack 
+* Created first set of user stories for HirED's core features
+
+## Action Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Carry out research on Agile methodologies | All members | Feb. 02 | 
+| Write additional user stories | All members | Feb. 02 | 
+| Set agile project board |  | Feb. 02 | 
+		
+## Retrospective
+**What was successful so far?**
+* All team members are equally engaged in the project
+* Efficient planning and time management 
+
+**What can be improved?**
+* Further discussion regarding how to organize all issues is needed. Long-term consideration need to be taken into account
 
 
-Meeting #2 - Feb 02
+# Alpha_Sprint1_Meeting2_MeetingDate_Feb02
 
-Attendees- everyone
+## Round Table
+* Created GitHub repository for the project and added team members, professor and TA
+* Selected team/repository name (Alpha)
+* Created first draft of the README.md for the description of the project
+* Chose the MERN stack 
+* Created first set of user stories for HirED's core features
+
+## Action Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Carry out research on Agile methodologies | All members | Feb. 02 | 
+| Write additional user stories | All members | Feb. 02 | 
+| Set agile project board |  | Feb. 02 | 
+		
+## Retrospective
+**What was successful so far?**
+* All team members are equally engaged in the project
+* Efficient planning and time management 
+
+**What can be improved?**
+* Further discussion regarding how to organize all issues is needed. Long-term consideration need to be taken into account
+
+
+
+
+
+
 
 Purpose: Discussion regarding sprint 1
 
