@@ -1,3 +1,5 @@
+![](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/blob/SPRINT_1/wiki/Banner%20-%201280%20x%20320%20-%20Sprint%20Deliverables.png)
+
 # Sprint 1
 
 | Activities | Sprint Details | Reference | Status | 
