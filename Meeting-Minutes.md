@@ -11,7 +11,7 @@ Action:
 4. Settled on technologies to be used (react, node js)
 5. Created user stories as issues for our core features
 
-
+testt
 
 
 Meeting #2 - Feb 02
