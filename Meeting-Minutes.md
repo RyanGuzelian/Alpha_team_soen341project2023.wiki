@@ -48,37 +48,8 @@ Meeting Minutes Template: [Meeting Template](#meeting-template)
 # Alpha_Sprint1_Meeting2_MeetingDate_Feb02
 
 ## Round Table
-* Created GitHub repository for the project and added team members, professor and TA
-* Selected team/repository name (Alpha)
-* Created first draft of the README.md for the description of the project
-* Chose the MERN stack 
-* Created first set of user stories for HirED's core features
-
-## Action Items
-| Items | Assignee | Due date | 
-| ------------------- | ------------------- |  ------------------- | 
-| Carry out research on Agile methodologies | All members | Feb. 02 | 
-| Write additional user stories | All members | Feb. 02 | 
-| Set agile project board | Ryan G. | Feb. 02 | 
-		
-## Retrospective
-**What was successful so far?**
-* All team members are equally engaged in the project
-* Efficient planning and time management 
-
-**What can be improved?**
-* Further discussion regarding how to organize all issues is needed. Long-term consideration need to be taken into account
-
-
-
-
-
-
-
-Purpose: Discussion regarding sprint 1
-
-Action: 
-1. Added more user stories
+* 
+* Added more user stories
 2. Added tasks for sprint 2
 3. Discussed on including project board
 4. Discussed on roles of each member within the project
@@ -88,3 +59,14 @@ Action:
     Grecia- full stack dev/ team member
     Ruawei- frontend dev/ team member
 
+## Action Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Write additional user stories | All members | Feb. 02 | 
+		
+## Retrospective
+**What was successful so far?**
+* All team members are equally engaged in the project
+
+**What can be improved?**
+* 
