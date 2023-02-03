@@ -67,6 +67,35 @@
 * Implementing a naming convention (for user stories, tasks, etc.) could be beneficial for the team
 
 
+# Alpha_Sprint1_Meeting2_MeetingDate_Feb03
+## Roll Call
+| Team Member | Role | Attendance | 
+| ------------------- | ------------------- |  ------------------- | 
+| Mansi G.| Minute Taker | present | 
+| Ryan G. | Attendee | present |  
+| Ruawei L.| Attendee | present |  
+| Cristian G. | Attendee | present |  
+| Grecia O. | Attendee | present |  
+
+## Round Table
+* Feedback from the client:
+* To add another user to the to user story persona
+* Revised the wiki (meeting minutes page)
+
+## Action Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Add individual branches | All members | Feb 03 |
+| Add user story numbers for linking with the tasks | All members | Feb 03 | 
+| Add one more user persona | All members | Feb 03 |
+		
+## Retrospective
+**What was successful so far?**
+* Team collaboration and defined user stories
+
+**What can be improved?**
+* Project board to link user stories with respective tasks for better tracking
+
 # Meeting Minutes Template
 ## Roll Call
 | Team Member | Role | Attendance | 
@@ -83,7 +112,7 @@
 ## Action Items
 | Items | Assignee | Due date | 
 | ------------------- | ------------------- |  ------------------- | 
-| TBD | TBD | TBD | 
+|  | TBD | TBD | 
 		
 ## Retrospective
 **What was successful so far?**
