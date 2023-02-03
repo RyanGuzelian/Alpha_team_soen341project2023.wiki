@@ -11,6 +11,7 @@
 **Meeting Log**
 * [Alpha_Sprint1_Meeting1_MeetingDate_Jan27](#alpha_sprint1_meeting1_meetingdate_jan27)
 * [Alpha_Sprint1_Meeting2_MeetingDate_Feb02](#alpha_sprint1_meeting2_meetingdate_feb02)
+* [Alpha_Sprint1_Meeting3_MeetingDate_Feb02](#alpha_sprint1_meeting2_meetingdate_feb03)
 
 **Template**
 * [Meeting Minutes Template](#meeting-minutes-template)
@@ -71,11 +72,11 @@
 ## Roll Call
 | Team Member | Role | Attendance | 
 | ------------------- | ------------------- |  ------------------- | 
-| Mansi G.| Minute Taker | present | 
-| Ryan G. | Attendee | present |  
-| Ruawei L.| Attendee | present |  
-| Cristian G. | Attendee | present |  
-| Grecia O. | Attendee | present |  
+| Mansi G.| Minute Taker | Present | 
+| Ryan G. | Attendee | Present |  
+| Ruawei L.| Attendee | Present |  
+| Cristian G. | Attendee | Present |  
+| Grecia O. | Attendee | Present |  
 
 ## Round Table
 * Feedback from the client:
