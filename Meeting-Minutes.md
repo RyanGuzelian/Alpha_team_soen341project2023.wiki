@@ -68,11 +68,11 @@ Meeting Minutes Template: [Meeting Minutes Template](#meeting-minutes-template)
 ## Roll Call
 | Team Member | Role | Attendance | 
 | ------------------- | ------------------- |  ------------------- | 
-| Mansi G.| Minute Taker |  | 
-| Ryan G. | Attendee |  |  
-| Ruawei L.| Attendee | |  
-| Cristian G. | Attendee |  |  
-| Grecia O. | Attendee |  |  
+| Mansi G.| Minute Taker | TBD | 
+| Ryan G. | Attendee | TBD |  
+| Ruawei L.| Attendee | TBD |  
+| Cristian G. | Attendee | TBD |  
+| Grecia O. | Attendee | TBD |  
 
 ## Round Table
 * TBD
