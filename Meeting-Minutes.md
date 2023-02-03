@@ -1,6 +1,6 @@
 ![](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/blob/SPRINT_1/wiki/Banner%20-%201280%20x%20320%20-%20Meeting%20Minutes.png)
 
-The purpose of this page is to keep track of our team interactions. 
+****The purpose of this page is to keep track of our team interactions. ****
 
 **Meeting Agenda**
 * **Roll Call**: taking attendance 
