@@ -11,7 +11,7 @@
 **Meeting Log**
 * [Alpha_Sprint1_Meeting1_MeetingDate_Jan27](#alpha_sprint1_meeting1_meetingdate_jan27)
 * [Alpha_Sprint1_Meeting2_MeetingDate_Feb02](#alpha_sprint1_meeting2_meetingdate_feb02)
-* [Alpha_Sprint1_Meeting3_MeetingDate_Feb02](#alpha_sprint1_meeting2_meetingdate_feb03)
+* [Alpha_Sprint1_Meeting3_MeetingDate_Feb03](#alpha_sprint1_meeting3_meetingdate_feb03)
 
 **Template**
 * [Meeting Minutes Template](#meeting-minutes-template)
