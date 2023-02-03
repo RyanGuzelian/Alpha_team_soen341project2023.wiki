@@ -1,8 +1,8 @@
 The purpose of this page is to keep track of our team interactions. 
 
 **Meeting Agenda**
-* **Roll Call**: attendance is taken
-* **Round Table**: discussing and working on issues as group, taking decisions, and monitoring project progress 
+* **Roll Call**: taking attendance 
+* **Round Table**: working on issues as group, discussing, taking decisions, and monitoring project progress 
 * **Action Items**: assigning tasks to be completed by the following week
 * **Retrospective**: reflecting and pointing out process improvements
 
