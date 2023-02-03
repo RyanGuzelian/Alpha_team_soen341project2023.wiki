@@ -1,5 +1,7 @@
 Meeting #1- Jan 27
+
 Attendees- everyone
+
 Purpose: Discussion regarding github repository
 
 Action: 
@@ -9,8 +11,12 @@ Action:
 4. Settled on technologies to be used (react, node js)
 5. Created user stories as issues for our core features
 
+
+
 Meeting #2 - Feb 02
+
 Attendees- everyone
+
 Purpose: Discussion regarding sprint 1
 
 Action: 
