@@ -1,3 +1,5 @@
+![](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/blob/SPRINT_1/wiki/Banner%20-%201280%20x%20320%20-%20Overview.png)
+
 # **Description**
 HirED is a fullstack ReactJS application built using NodeJS, ExpressJS and MongoDB. Through HirEd, job seekers can find potential employers all accross North America, encompassing all industries. As a career services platform, HirED applicants can build their portfolio from scratch while they look for job opportunities. On the other hand, employeers can find specific candidates according to their needs.
 
