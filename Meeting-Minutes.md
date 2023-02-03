@@ -67,7 +67,7 @@
 * Implementing a naming convention (for user stories, tasks, etc.) could be beneficial for the team
 
 
-# Alpha_Sprint1_Meeting2_MeetingDate_Feb03
+# Alpha_Sprint1_Meeting3_MeetingDate_Feb03
 ## Roll Call
 | Team Member | Role | Attendance | 
 | ------------------- | ------------------- |  ------------------- | 
