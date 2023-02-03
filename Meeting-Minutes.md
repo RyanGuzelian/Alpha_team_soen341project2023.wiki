@@ -48,16 +48,10 @@ Meeting Minutes Template: [Meeting Template](#meeting-template)
 # Alpha_Sprint1_Meeting2_MeetingDate_Feb02
 
 ## Round Table
-* 
 * Added more user stories
-2. Added tasks for sprint 2
-3. Discussed on including project board
-4. Discussed on roles of each member within the project
-    Ryan- Team Lead/ full stack dev/ scrum master
-    Mansi- frontend dev/ team member
-    Cristian- backend dev/ team member
-    Grecia- full stack dev/ team member
-    Ruawei- frontend dev/ team member
+* Added a few tasks for Sprint 2
+* Assigned roles to each team member
+* Discussed the project board and use of milestone
 
 ## Action Items
 | Items | Assignee | Due date | 
@@ -69,4 +63,4 @@ Meeting Minutes Template: [Meeting Template](#meeting-template)
 * All team members are equally engaged in the project
 
 **What can be improved?**
-* 
+* ...
