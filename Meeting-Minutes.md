@@ -65,3 +65,26 @@ Meeting Minutes Template: [Meeting Minutes Template](#meeting-minutes-template)
 
 
 # Meeting Minutes Template
+## Roll Call
+| Team Member | Role | Attendance | 
+| ------------------- | ------------------- |  ------------------- | 
+| Mansi G.| Minute Taker |  | 
+| Ryan G. | Attendee |  |  
+| Ruawei L.| Attendee | |  
+| Cristian G. | Attendee |  |  
+| Grecia O. | Attendee |  |  
+
+## Round Table
+* TBD
+
+## Action Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| TBD | TBD | TBD | 
+		
+## Retrospective
+**What was successful so far?**
+* TBD
+
+**What can be improved?**
+* TBD
