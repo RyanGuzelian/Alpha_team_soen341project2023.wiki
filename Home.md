@@ -1,1 +1,1 @@
-Welcome to the Magma_team_soen341project2023 wiki!
+Welcome to the Alpha_team_soen341project2023 wiki!
