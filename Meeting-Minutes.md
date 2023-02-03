@@ -10,7 +10,7 @@ The purpose of this page is to keep track of our team interactions.
 * [Alpha_Sprint1_Meeting1_MeetingDate_Jan27](#alpha_sprint1_meeting1_meetingdate_jan27)
 * [Alpha_Sprint1_Meeting2_MeetingDate_Feb02](#alpha_sprint1_meeting2_meetingdate_feb02)
 
-Meeting Minutes Template: [Meeting Minutes Template](#meeting-minutes-template)
+[Meeting Minutes Template](#meeting-minutes-template)
 
 # Alpha_Sprint1_Meeting1_MeetingDate_Jan27
 ## Roll Call
