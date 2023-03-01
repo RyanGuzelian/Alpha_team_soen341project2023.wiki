@@ -19,19 +19,19 @@
 | ------------------- | ------------------- |  ------------------- | ------------------- | 
 | **Label Creation** | Create issues with the label 'User Story' | Link to: [GitHub Labels](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/issues/labels)| Completed |
 | **User Stories** | Define user stories in the proper format: __**As a __, I want to __ because __**__ | Link to: [Sprint 2 Board](https://github.com/users/RyanGuzelian/projects/1)| Completed |  
-| Task Breakdown | Break down these user stories into tasks and create references appropriately | Link to: [Breakdown Explanation]| Completed |
-| Story Points | Allocate story points to the user stories with explanation | Link to: [Story Point Allocation: Planning Poker]  | Completed |  
-| Feature Development | Develop at least one feature and implement it, share it and contribute all to the work | Link to: [Browse Feature] | Completed |
-| Acceptance Tests | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub | Link to: [Acceptance Tests] Link to: [Methodology]| Completed |
+| **Task Breakdown** | Break down these user stories into tasks and create references appropriately | Link to: [Breakdown Explanation]| Completed |
+| **Story Points** | Allocate story points to the user stories with explanation | Link to: [Story Point Allocation: Planning Poker]  | Completed |  
+| **Feature Development** | Develop at least one feature and implement it, share it and contribute all to the work | Link to: [Browse Feature] | Completed |
+| **Acceptance Tests** | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub | Link to: [Acceptance Tests] Link to: [Methodology]| Completed |
 | Risks | Identify some risks with importance and consequences and possible countermeasure | Link to: [Risk Assessment] More details: [Discussion] | Completed |
-| Sprint Planning | Summarize your plan for next sprint | Link to: [Sprint Planning] | Completed |
-| Meeting Minutes| Update the meetings minutes | Link to: [Meeting Minutes] | Completed |
+| **Sprint Planning **| Summarize your plan for next sprint | Link to: [Sprint Planning] | Completed |
+| **Meeting Minutes**| Update the meetings minutes | Link to: [Meeting Minutes] | Completed |
 
 ## Label Creation
 Custom labels were created to help us categorize issues, pull requests, and discussions. The labels were grouped by color, according to broad themes.
 Additionally, descriptions for each label were added to let contributors know which label they should use.
 
-To view the full list of labels and their descriptions, visit: [GitHub Labels].
+To view the full list of labels and their descriptions, visit: [GitHub Labels] (https://github.com/RyanGuzelian/Alpha_team_soen341project2023/issues/labels).
 
 ## User Stories
 User stories were defined in the proper format: __**As a __, I want to __ because __**__ .
