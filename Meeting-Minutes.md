@@ -97,6 +97,34 @@
 **What can be improved?**
 * Project board to link user stories with respective tasks for better tracking
 
+# Alpha_Sprint1_Meeting4_MeetingDate_Feb21
+## Roll Call
+| Team Member | Role | Attendance | 
+| ------------------- | ------------------- |  ------------------- | 
+| Mansi G.| Minute Taker | Present | 
+| Ryan G. | Attendee | Present |  
+| Ruawei L.| Attendee | Present |  
+| Cristian G. | Attendee | Present |  
+| Grecia O. | Attendee | Present |  
+
+## Round Table
+* Discussed and Reassigned tasks for Sprint 2
+* Added story points to the user stories
+* Created Research related tasks
+
+## Action Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Implemente technologies for database | RG, CG | Feb 28 |
+| Create frontend components such as home page and client home page | MG | Feb 28 |
+| Format for Acceptance Test | All members | Feb 28 |
+| Backend Framework  | RG, CG | Feb 28 |
+| Risk Analysis  | GB | Feb 28 |
+		
+
+**What can be improved?**
+* Backend and Frontend needs to be developed
+
 # Meeting Minutes Template
 ## Roll Call
 | Team Member | Role | Attendance | 
