@@ -12,6 +12,7 @@
 * [Alpha_Sprint1_Meeting1_MeetingDate_Jan27](#alpha_sprint1_meeting1_meetingdate_jan27)
 * [Alpha_Sprint1_Meeting2_MeetingDate_Feb02](#alpha_sprint1_meeting2_meetingdate_feb02)
 * [Alpha_Sprint1_Meeting3_MeetingDate_Feb03](#alpha_sprint1_meeting3_meetingdate_feb03)
+* [Alpha_Sprint2_Meeting4_MeetingDate_Feb21](#alpha_sprint2_meeting4_meetingdate_feb23)
 
 **Template**
 * [Meeting Minutes Template](#meeting-minutes-template)
@@ -97,7 +98,7 @@
 **What can be improved?**
 * Project board to link user stories with respective tasks for better tracking
 
-# Alpha_Sprint1_Meeting4_MeetingDate_Feb21
+# Alpha_Sprint2_Meeting4_MeetingDate_Feb21
 ## Roll Call
 | Team Member | Role | Attendance | 
 | ------------------- | ------------------- |  ------------------- | 
@@ -108,22 +109,21 @@
 | Grecia O. | Attendee | Present |  
 
 ## Round Table
-* Discussed and Reassigned tasks for Sprint 2
+* Discussed and reassigned tasks for Sprint 2
 * Added story points to the user stories
-* Created Research related tasks
+* Created non-technical labels and tasks
 
 ## Action Items
 | Items | Assignee | Due date | 
 | ------------------- | ------------------- |  ------------------- | 
-| Implemente technologies for database | RG, CG | Feb 28 |
-| Create frontend components such as home page and client home page | MG | Feb 28 |
-| Format for Acceptance Test | All members | Feb 28 |
+| Implement technologies for database | RG, CG | Feb 28 |
+| Create front-end components such as home page and client home page | MG | Feb 28 |
+| Discuss format for acceptance tests | All members | Feb 28 |
 | Backend Framework  | RG, CG | Feb 28 |
-| Risk Analysis  | GB | Feb 28 |
+| Carry out risk comprehensive risk analysis | GB | Feb 28 |
 		
-
 **What can be improved?**
-* Backend and Frontend needs to be developed
+* Front-end and back-end frameworks both need substantial effort
 
 # Meeting Minutes Template
 ## Roll Call
