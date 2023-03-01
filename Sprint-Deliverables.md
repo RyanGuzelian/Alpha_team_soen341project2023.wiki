@@ -24,7 +24,7 @@
 | **Feature Development** | Develop at least one feature and implement it, share it and contribute all to the work | Link to: [Need to add brief description](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#feature-development)| Completed |
 | **Acceptance Tests** | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub | Link to: [Acceptance Tests] Link to: [Methodology]| Completed |
 | **Risks**| Identify some risks with importance and consequences and possible countermeasure | Link to: [Risk Analysis](https://bit.ly/Hired-Risks-Analysis), for more details: [Discussion](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#risk-assessment)| Completed |
-| **Sprint Planning**| Summarize your plan for next sprint | Link to: [Sprint Planning] | Completed |
+| **Sprint Planning**| Summarize your plan for next sprint | Link to: [Sprint Planning](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#sprint-planning) | Completed |
 | **Meeting Minutes**| Update the meetings minutes | Link to: [Meeting Minutes] | Completed |
 
 ## Label Creation
@@ -76,4 +76,4 @@ Additionally, the team also discussed two risks associated with the overall proj
 | A team member leaves the project | Medium | High | Medium | Maintain documentation in order.|
 
 ## Sprint Planning
-An agile project board on GitHub were implemented to organize and prioritize our work. Visit: [Sprint 3 Board](https://github.com/users/RyanGuzelian/projects/5), or check [User Story & Task Breakdown Tracker](https://bit.ly/Hired-Risks-Analysis), it contains a description for Sprints 3 and 4.
+An agile project board on GitHub were implemented to organize and prioritize our work. Visit: [Sprint 3 Board](https://github.com/users/RyanGuzelian/projects/5), or check [User Story & Task Breakdown Tracker](https://bit.ly/Hired-Risks-Analysis), it contains a full description for Sprints 3 and 4.
