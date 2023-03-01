@@ -23,7 +23,7 @@
 | **Story Points** | Allocate story points to the user stories with explanation | Link to: [Story Point Allocation: Planning Poker](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#story-points) | Completed |  
 | **Feature Development** | Develop at least one feature and implement it, share it and contribute all to the work | Link to: [Browse Feature](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#feature-development)| Completed |
 | **Acceptance Tests** | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub | Link to: [Acceptance Tests] Link to: [Methodology]| Completed |
-| **Risks**| Identify some risks with importance and consequences and possible countermeasure | Link to: [Risk Analysis](https://bit.ly/Hired-Risks-Analysis) More details: [Discussion](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#risk-assessment)| Completed |
+| **Risks**| Identify some risks with importance and consequences and possible countermeasure | Link to: [Risk Analysis](https://bit.ly/Hired-Risks-Analysis) For more details: [Discussion](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#risk-assessment)| Completed |
 | **Sprint Planning**| Summarize your plan for next sprint | Link to: [Sprint Planning] | Completed |
 | **Meeting Minutes**| Update the meetings minutes | Link to: [Meeting Minutes] | Completed |
 
