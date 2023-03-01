@@ -76,4 +76,4 @@ Additionally, the team also discussed two risks associated with the overall proj
 | A team member leaves the project | Medium | High | Medium | Maintain documentation in order.|
 
 ## Sprint Planning
-An agile project board on GitHub were implemented to organize and prioritize our work. Visit: [Sprint 3 Board](https://github.com/users/RyanGuzelian/projects/5), or check [User Story & Task Breakdown Tracker](https://bit.ly/Hired-Risks-Analysis), it contains a full description for Sprints 3 and 4.
+An agile project board on GitHub were implemented to organize and prioritize our work. Visit: [Sprint 3 Board](https://github.com/users/RyanGuzelian/projects/5), and make sure to read our [User Story & Task Breakdown Tracker](https://bit.ly/Hired-Risks-Analysis), it contains a full description for Sprints 3 and 4.
