@@ -36,10 +36,11 @@ To view the full list of labels and their descriptions, visit: [GitHub Labels](h
 ## User Stories
 User stories were defined in the proper format: __**As a __, I want to __ because __**__ .
 Buzzwords, technical terminology, and acronyms were avoid to keep them simple and accurate. What is more, as sprint planning took place and we worked on defining the upcoming work for future sprints, we developed user stories from the following perspectives:
-* As a X: to encompass the general features available to all of the users of the web app.
-* As a X: to encompass the additional features available specifically to X.
-* As a X: to encompass the additional features available specifically to X.
-* As a X: to encompass the additional features available specifically for X.
+* As a General User: to encompass the general features available to all of the users of the web app.
+* As an Admin: to encompass the additional features available specifically to Administrators.
+* As an Advisor: to encompass the additional features available specifically to Advisors.
+* As an Employer: to encompass the additional features available specifically to Employers.
+* As a Job Seeker: to encompass the additional features available specifically for Job Seekers.
 
 To view the full list of user stories, visit: [GitHub Issues]. To quickly identify user stories, note that all of them have the corresponding User Story label applied to them. 
 
