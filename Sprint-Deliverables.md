@@ -25,7 +25,7 @@
 | **Acceptance Tests** | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub | Link to: [Acceptance Tests] Link to: [Methodology]| Completed |
 | **Risks**| Identify some risks with importance and consequences and possible countermeasure | Link to: [Risk Analysis](https://bit.ly/Hired-Risks-Analysis), for more details: [Discussion](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#risk-assessment)| Completed |
 | **Sprint Planning**| Summarize your plan for next sprint | Link to: [Sprint Planning](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#sprint-planning) | Completed |
-| **Meeting Minutes**| Update the meetings minutes | Link to: [Meeting Minutes] | Completed |
+| **Meeting Minutes**| Update the meetings minutes | Link to: [Meeting Minutes](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Meeting-Minutes)| Completed |
 
 ## Label Creation
 Custom labels were created to help us categorize issues, pull requests, and discussions. The labels were grouped by color, according to broad themes.
