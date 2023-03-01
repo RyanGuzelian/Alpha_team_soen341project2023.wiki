@@ -51,13 +51,8 @@ In order to properly link tasks to their corresponding user stories, references 
 In an effort to obtain user story estimates, the team used an agile estimating and planning technique called Planning Poker.
 
 ### Planning Poker
-Planning poker is a consensus-based estimating technique used by development teams to estimate their product backlogs. The goal was to get estimates that would help determine how much work can be done during a sprint. We used a series of cards with the following numbers on each card: 0.5, 1, 1.5, 3. These cards were used to estimate the story points for each user story. Before starting, the team needed to have a reference in regards to which stories should be worth a 0.5 and a 3. To start, two stories from the backlog were selected: 
-* User Story #X: As a User, I want to be able to have my own profile because it will allow me to store personal information for future use.
-* User Story #X: As a User, I want to browse through the product catalogue because it will allow me to see all the options available for me. 
-
-User Story #X is related to creating a registration form, overall the team agreed that stories involving simple forms and operations should be worth 0.5 story points. In contrast, User Story #3 requires additional operations to manipulate the database. In this case, the team agreed that this kind of story should be worth 3 story points. 
-
-Once consensus was achieved, the team started playing Planning Poker. Each story was read, and a discussion took place. Everyone provided an estimate and voting took place to decide on the final story points allocated to each user story. The process did include looking at tasks as well in order to get a deeper understanding. Lastly, GitHub allowed the team to assign story points labels accordingly.
+Planning poker is a consensus-based estimating technique used by development teams to estimate their product backlogs. The goal was to get estimates that would help determine how much work can be done during a sprint. We used a series of cards with the following numbers 0, 1, 2, 3, 5, 8, 13 (Fibonacci sequence). These cards were used to estimate the story points for each user story. As a reference, we considered that front-end tasks such as designing or creating forms would be worth 2 user story points (given that the majority of members are new to React components), at this stage, members are still familiarizing themselves with the chosen back-end technologies, and we determined it is requiring similar effort, at this point. Nonetheless, we hope to adjust story points as the team gains more experience. It is expected that by Sprint 3, front-end tasks will require less effort than back-end tasks.
+Once consensus was achieved, story points were allocated to each user story. The process did include looking at tasks as well in order to get a deeper understanding. 
 
 ## Feature Development
 For Sprint 2, we worked on 
