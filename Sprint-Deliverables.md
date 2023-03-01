@@ -23,15 +23,15 @@
 | **Story Points** | Allocate story points to the user stories with explanation | Link to: [Story Point Allocation: Planning Poker]  | Completed |  
 | **Feature Development** | Develop at least one feature and implement it, share it and contribute all to the work | Link to: [Browse Feature] | Completed |
 | **Acceptance Tests** | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub | Link to: [Acceptance Tests] Link to: [Methodology]| Completed |
-| Risks | Identify some risks with importance and consequences and possible countermeasure | Link to: [Risk Assessment] More details: [Discussion] | Completed |
-| **Sprint Planning **| Summarize your plan for next sprint | Link to: [Sprint Planning] | Completed |
+| **Risks **| Identify some risks with importance and consequences and possible countermeasure | Link to: [Risk Assessment] More details: [Discussion] | Completed |
+| **Sprint Planning**| Summarize your plan for next sprint | Link to: [Sprint Planning] | Completed |
 | **Meeting Minutes**| Update the meetings minutes | Link to: [Meeting Minutes] | Completed |
 
 ## Label Creation
 Custom labels were created to help us categorize issues, pull requests, and discussions. The labels were grouped by color, according to broad themes.
 Additionally, descriptions for each label were added to let contributors know which label they should use.
 
-To view the full list of labels and their descriptions, visit: [GitHub Labels] (https://github.com/RyanGuzelian/Alpha_team_soen341project2023/issues/labels).
+To view the full list of labels and their descriptions, visit: [GitHub Labels](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/issues/labels).
 
 ## User Stories
 User stories were defined in the proper format: __**As a __, I want to __ because __**__ .
@@ -52,15 +52,13 @@ In an effort to obtain user story estimates, the team used an agile estimating a
 ### Planning Poker
 Planning poker can be defined as a gamified consensus-based technique used by development teams to estimate their product backlogs. The goal was to get estimates that would help determine how much work can be done during a sprint.  
 
-We used a series of cards with the following numbers on each card: 1, 2, 3, 5, 8, 13. These cards were used to estimate the story points for each user story. Before starting, the team needed to have a reference in regards to which stories should be worth a 2 and a 5. To start, we picked two stories from the backlog:
-* User Story #1: As a User, I want to be able to have my own profile because it will allow me to store personal information for future use.
-* User Story #3: As a User, I want to browse through the product catalogue because it will allow me to see all the options available for me. 
+We used a series of cards with the following numbers on each card: 0.5, 1, 1.5, 3. These cards were used to estimate the story points for each user story. Before starting, the team needed to have a reference in regards to which stories should be worth a 0.5 and a 3. To start, we picked two stories from the backlog:
+* User Story #X: As a User, I want to be able to have my own profile because it will allow me to store personal information for future use.
+* User Story #X: As a User, I want to browse through the product catalogue because it will allow me to see all the options available for me. 
 
-User Story #1 is related to creating a registration form, overall the team agreed that stories involving simple forms and operations should be worth 2 story points. In contrast, User Story #3 requires additional operations to manipulate the database. In this case, the team agreed that this kind of story should be worth 5 story points. 
+User Story #X is related to creating a registration form, overall the team agreed that stories involving simple forms and operations should be worth 0.5 story points. In contrast, User Story #3 requires additional operations to manipulate the database. In this case, the team agreed that this kind of story should be worth 3 story points. 
 
-Once consensus was achieved, the team started playing Planning Poker. Each story was read, and a discussion took place. Everyone provided an estimate and voting took place to decide on the final story points allocated to each user story. 
-
-The process did include looking at tasks as well in order to get a deeper understanding. Lastly, GitHub allowed the team to assign story points labels accordingly.
+Once consensus was achieved, the team started playing Planning Poker. Each story was read, and a discussion took place. Everyone provided an estimate and voting took place to decide on the final story points allocated to each user story. The process did include looking at tasks as well in order to get a deeper understanding. Lastly, GitHub allowed the team to assign story points labels accordingly.
 
 ## Feature Development
 For Sprint 2, we worked on 
