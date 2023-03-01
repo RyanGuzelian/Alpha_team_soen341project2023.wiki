@@ -72,13 +72,8 @@ To view a full list of the risks identified so far, visit: [Risk Analysis](https
 Additionally, the team also discussed two risks associated with the overall project including:
 | Risk | Probability | Impact | Level | Countermeasure |
 | ------------------- | ------------------- |  ------------------- | ------------------- | ------------------- |
-| Underestimating the time required to complete a Sprint. | Low | High | Low | Estimate story points and revise periodically. |
-| A team member leaves the project. | Medium | High | Medium | Maintain documentation in order.|
+| Underestimating the time required to complete a Sprint | Low | High | Low | Estimate story points and revise periodically. |
+| A team member leaves the project | Medium | High | Medium | Maintain documentation in order.|
 
 ## Sprint Planning
-An agile project board on GitHub was implemented to organize and prioritize our work. Boards for the Sprint Backlogs were created as well.
-
-Please refer to the following example:
-Insert screenshot
-
-To view the sprint backlogs, visit: [Agile Project Board].
+An agile project board on GitHub were implemented to organize and prioritize our work. Visit: [Sprint 3 Board](https://github.com/users/RyanGuzelian/projects/5), or check [User Story & Task Breakdown Tracker](https://bit.ly/Hired-Risks-Analysis), it contains a description for Sprints 3 and 4.
