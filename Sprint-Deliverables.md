@@ -66,10 +66,8 @@ To view a list of acceptance tests, visit: [Acceptance Tests]
 
 Risks were identified by carefully evaluating each user story. Once the risks were identified, possible consequences, and countermeasures were included. Finally, a risk matrix was used to properly classify the risk according to its probability and overall impact. 
  
-To view a full list of the risks identified so far, visit: [Risk Analysis](https://bit.ly/Hired-Risks-Analysis).
-
-Please refer to the following risk matrix for reference: 
-
+To view a full list of the risks identified so far, visit: [Risk Analysis](https://bit.ly/Hired-Risks-Analysis). The following reference matrix was employed to determine the appropriate risk levels. 
+![](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/blob/SPRINT_1/wiki/Risk%20Matrix.png)
 
 Additionally, the team also discussed two risks associated with the overall project including:
 | Risk | Probability | Impact | Level | Countermeasure |
