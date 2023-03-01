@@ -17,8 +17,8 @@
 
 | Activities | Sprint Details | Reference | Status | 
 | ------------------- | ------------------- |  ------------------- | ------------------- | 
-| Label Creation | Create issues with the label 'User Story' | Link to: [GitHub Labels]| Completed |
-| User Stories | Define user stories in the proper format: __**As a __, I want to __ because __**__ | Link to: [GitHub Issues]| Completed |  
+| **Label Creation** | Create issues with the label 'User Story' | Link to: [GitHub Labels](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/issues/labels)| Completed |
+| **User Stories** | Define user stories in the proper format: __**As a __, I want to __ because __**__ | Link to: [GitHub Issues]| Completed |  
 | Task Breakdown | Break down these user stories into tasks and create references appropriately | Link to: [Breakdown Explanation]| Completed |
 | Story Points | Allocate story points to the user stories with explanation | Link to: [Story Point Allocation: Planning Poker]  | Completed |  
 | Feature Development | Develop at least one feature and implement it, share it and contribute all to the work | Link to: [Browse Feature] | Completed |
