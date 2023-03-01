@@ -19,7 +19,7 @@
 | ------------------- | ------------------- |  ------------------- | ------------------- | 
 | **Label Creation** | Create issues with the label 'User Story' | Link to: [GitHub Labels](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/issues/labels)| Completed |
 | **User Stories** | Define user stories in the proper format: __**As a __, I want to __ because __**__ | Link to: [Issues](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/issues)| Completed |  
-| **Task Breakdown** | Break down these user stories into tasks and create references appropriately | Link to: [Breakdown Explanation]| Completed |
+| **Task Breakdown** | Break down these user stories into tasks and create references appropriately | Link to: [User Story & Task Breakdown Tracker](https://bit.ly/Hired-Risks-Analysis)| Completed |
 | **Story Points** | Allocate story points to the user stories with explanation | Link to: [Story Point Allocation: Planning Poker](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#story-points) | Completed |  
 | **Feature Development** | Develop at least one feature and implement it, share it and contribute all to the work | Link to: [Browse Feature](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#feature-development)| Completed |
 | **Acceptance Tests** | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub | Link to: [Acceptance Tests] Link to: [Methodology]| Completed |
