@@ -125,6 +125,42 @@
 **What can be improved?**
 * Front-end and back-end frameworks both need substantial effort
 
+
+# Alpha_Sprint2_Meeting4_MeetingDate_Feb28
+## Roll Call
+| Team Member | Role | Attendance | 
+| ------------------- | ------------------- |  ------------------- | 
+| Mansi G.| Minute Taker | Present | 
+| Ryan G. | Attendee | Present |  
+| Ruawei L.| Attendee | Present |  
+| Cristian G. | Attendee | Present |  
+| Grecia O. | Attendee | Present |  
+
+## Round Table
+* Added frontend and backend modules to individual branches
+* Added risk analysis and refined issues
+
+## Action Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Fix styling for pages | MG | Feb 28 |
+| Add routing to frontend | RG | Feb 28 |
+| Update backend | CG | Feb 28 |
+| Add updates to main branch (merge)  | All members | Feb 28 |
+| Add acceptance test to the repository | GB | Feb 28 |
+| Making connection to frontend and backend | RG, CG, MG, GB | Feb 28 |
+		
+## Retrospective
+**What was successful so far?**
+* Errors were resolved in frontend and backend files
+* Routing in frontend pages
+
+**What can be improved?**
+* Styling in frontend
+* Discussing issues before creating to avoid duplicates
+
+
+
 # Meeting Minutes Template
 ## Roll Call
 | Team Member | Role | Attendance | 
