@@ -72,8 +72,11 @@ Planning poker is a consensus-based estimating technique used by development tea
 Once consensus was achieved, story points were allocated to each user story. The process did include looking at tasks as well in order to get a deeper understanding. 
 
 ## Feature Development
-For Sprint 2, we worked on 
-
+| Sprint | core Feature | Description|
+| ----------- | ------------------- |  ------------------- |
+|Sprint 1 | * Setting up GitHub * Assigning Roles * Creating firsts User Stories * Defining project parameters and guidelines  | In Sprint 1 the team familiarized with GitHub, we defined the language, frameworks and tools |
+|Sprint 2 | * Adding Sign in and Sign up features * Adding profile page * Adding more User stories | Team worked on creating more User stories as well as implementing 2 of the 4 core features |
+|Sprint 3 | * Adding Posts management feature * Adding notification System * Adding more User stories | Team worked on creating more User stories as well as implementing all core features |
 ## Acceptance Tests
 Acceptance tests were created considering both success and failure scenarios. 
 
