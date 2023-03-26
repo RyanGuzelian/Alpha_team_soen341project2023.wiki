@@ -34,15 +34,14 @@
 
 | Activities | Sprint Details | Reference | Status | 
 | ------------------- | ------------------- |  ------------------- | ------------------- | 
-| **Label Creation** | Create issues with the label 'User Story' | Link to: [GitHub Labels](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/issues/labels)| In Progress |
-| **User Stories** | Define user stories in the proper format: __**As a __, I want to __ because __**__ | Link to: [Issues](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/issues)| In Progress |  
-| **Task Breakdown** | Break down these user stories into tasks and create references appropriately | Link to: [User Story & Task Breakdown Tracker](https://bit.ly/Hired-Risks-Analysis)| In Progress |
-| **Story Points** | Allocate story points to the user stories with explanation | Link to: [Story Point Allocation: Planning Poker](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#story-points) | In Progress |  
+| **User Stories** | Define user stories in the proper format: __**As a __, I want to __ because __**__ | Link to: [Issues](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/issues)| Completed |  
+| **Task Breakdown** | Break down these user stories into tasks and create references appropriately | Link to: [User Story & Task Breakdown Tracker](https://bit.ly/Hired-Risks-Analysis)| Completed |  
 | **Feature Development** | Develop all 4 core features | Link to: [Need to add brief description](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#feature-development)| In Progress |
-| **Acceptance Tests** | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub | Link to: [Acceptance Tests] Link to: [Methodology]| In Progress |
-| **Risks**| Identify some risks with importance and consequences and possible countermeasure | Link to: [Risk Analysis](https://bit.ly/Hired-Risks-Analysis), for more details: [Discussion](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#risk-assessment)| In Progress |
-| **Sprint Planning**| Summarize your plan for next sprint | Link to: [Sprint Planning](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#sprint-planning) | In Progress |
-| **Meeting Minutes**| Update the meetings minutes | Link to: [Meeting Minutes](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Meeting-Minutes)| In Progress |
+| **Acceptance Tests** | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub | Link to: [[Acceptance Tests](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3A%22Acceptance+Test%22)] Link to: [Methodology]| Completed |
+| **Risks**| Identify some risks with importance and consequences and possible countermeasure | Link to: [Risk Analysis](https://bit.ly/Hired-Risks-Analysis), for more details: [Discussion](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#risk-assessment)| Completed |
+| **Sprint Planning**| Summarize your plan for next sprint | Link to: [Sprint Planning](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Sprint-Deliverables#sprint-planning) | Completed |
+| **Meeting Minutes**| Update the meetings minutes | Link to: [Meeting Minutes](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/wiki/Meeting-Minutes)| Completed |
+| **Continuous Integration Pipeline**| Automatic tests execution while committing to the main branch | In Progress |
 
 ## Label Creation
 Custom labels were created to help us categorize issues, pull requests, and discussions. The labels were grouped by color, according to broad themes.
