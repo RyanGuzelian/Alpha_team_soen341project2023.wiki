@@ -80,7 +80,7 @@ Once consensus was achieved, story points were allocated to each user story. The
 ## Acceptance Tests
 Acceptance tests were created considering both success and failure scenarios. 
 
-To view a list of acceptance tests, visit: [https://github.com/RyanGuzelian/Alpha_team_soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3A%22Acceptance+Test%22]
+To view a list of acceptance tests, visit: [(https://github.com/RyanGuzelian/Alpha_team_soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3A%22Acceptance+Test%22)]
 
 ## Risk Assessment
 
