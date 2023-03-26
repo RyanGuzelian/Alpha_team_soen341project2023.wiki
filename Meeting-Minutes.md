@@ -196,7 +196,7 @@
 * Styling in frontend
 * Separation of different type of users in frontend
 
-# Meeting Minutes Template
+# Alpha_Sprint3_Meeting5_MeetingDate_Mar24
 ## Roll Call
 | Team Member | Role | Attendance | 
 | ------------------- | ------------------- |  ------------------- | 
