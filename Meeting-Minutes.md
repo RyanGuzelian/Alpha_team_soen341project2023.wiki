@@ -161,6 +161,70 @@
 
 
 
+# Alpha_Sprint3_Meeting5_MeetingDate_Mar11
+## Roll Call
+| Team Member | Role | Attendance | 
+| ------------------- | ------------------- |  ------------------- | 
+| Mansi G.| Minute Taker | Present | 
+| Ryan G. | Attendee | Present |  
+| Ruawei L.| Attendee | Present |  
+| Cristian G. | Attendee | Present |  
+| Grecia O. | Attendee | Present |  
+
+## Round Table
+* Added remaining core features to the backend
+* Added acceptance test flows for user stories of core features
+* Added user stories and related tasks for type- admin and advisor
+
+## Action Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Backend feature: add/create/delete/edit posts | CG | Mar 24 |
+| Backend feature: create posts and apply for them | CG | Mar 24 |
+| Frontend: Add post method to sign up and save user data for sign in page | RG | Mar 24 |
+| Frontend: Add 'Post Job' feature for employers | RG | Mar 24 |
+| Frontend: Display available jobs on 'Explore Jobs' page | MG | Mar 24 |
+| Add Acceptance Test flows for all user stories | MG, GB | Mar 24 |
+		
+## Retrospective
+**What was successful so far?**
+* Backend features : login/sign up and create/edit/delete job postings
+* Available Job postings displayed 
+* Post Job feature created. Sign in and sign up pages updated
+
+**What can be improved?**
+* Styling in frontend
+* Separation of different type of users in frontend
+
+# Meeting Minutes Template
+## Roll Call
+| Team Member | Role | Attendance | 
+| ------------------- | ------------------- |  ------------------- | 
+| Mansi G.| Minute Taker | Present | 
+| Ryan G. | Attendee | Present |  
+| Ruawei L.| Attendee | Present |  
+| Cristian G. | Attendee | Present |  
+| Grecia O. | Attendee | Present |  
+
+## Round Table
+* Post and get methods to retrieve and post data from frontend to backend
+
+## Action Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Retrieve user data to user profile on 'Profile' page | MG | Mar 25 | 
+| Restricting pages access to certain type of user | RG | Mar 25 |
+| core feature: 'Candidate applied' notification to employer | RG, CG, MG, GB | Mar 25 |
+| additional feature: change UI | RG, CG, MG, GB | Mar 25 |
+		
+## Retrospective
+**What was successful so far?**
+* Added open issue to change UI theme (requested by the client)
+
+**What can be improved?**
+* Creation of additional features in backend and frontend
+* Formatting for 'Explore Jobs' page
+
 # Meeting Minutes Template
 ## Roll Call
 | Team Member | Role | Attendance | 
