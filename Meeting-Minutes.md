@@ -13,6 +13,11 @@
 * [Alpha_Sprint1_Meeting2_MeetingDate_Feb02](#alpha_sprint1_meeting2_meetingdate_feb02)
 * [Alpha_Sprint1_Meeting3_MeetingDate_Feb03](#alpha_sprint1_meeting3_meetingdate_feb03)
 * [Alpha_Sprint2_Meeting4_MeetingDate_Feb21](#alpha_sprint2_meeting4_meetingdate_feb21)
+* [Alpha_Sprint2_Meeting5_MeetingDate_Feb28](#aplha_sprint2_meeting5_meetingdate_feb28)
+* [Alpha_Sprint3_Meeting5_MeetingDate_Mar11](#aplha_sprint2_meeting6_meetingdate_mar11)
+* [Alpha_Sprint3_Meeting5_MeetingDate_Mar24](#aplha_sprint2_meeting7_meetingdate_mar24)
+* [Alpha_Sprint3_Meeting5_MeetingDate_Apr07](#aplha_sprint2_meeting8_meetingdate_apr07)
+* [Alpha_Sprint3_Meeting5_MeetingDate_Apr13](#aplha_sprint2_meeting9_meetingdate_apr13)
 
 **Template**
 * [Meeting Minutes Template](#meeting-minutes-template)
@@ -225,6 +230,69 @@
 * Creation of additional features in backend and frontend
 * Formatting for 'Explore Jobs' page
 
+# Alpha_Sprint3_Meeting5_MeetingDate_Apr07
+## Roll Call
+| Team Member | Role | Attendance | 
+| ------------------- | ------------------- |  ------------------- | 
+| Mansi G.| Minute Taker | Present | 
+| Ryan G. | Attendee | Present |  
+| Ruawei L.| Attendee | Present |  
+| Cristian G. | Attendee | Present |  
+| Grecia O. | Attendee | Present |  
+
+## Round Table
+* Accessibility of individual post
+* Adding of update and delete post feature on backend
+
+## Action Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Feature- To be able to apply on posts | RG | Apr 13 | 
+| Feature- To be able to change UX (additional) | MG, GB | Apr 13 |
+| Initiate SonarQube integration | RG, RL | Apr 13 |
+| Implementation of update and delete post on backend | CG | Apr 13 |
+		
+## Retrospective
+**What was successful so far?**
+* Implementation of update and delete post feature
+* Implementation of apply to job feature
+
+**What can be improved?**
+* Frontend Styling
+* SonarQube integration
+
+# Alpha_Sprint3_Meeting5_MeetingDate_Apr13
+## Roll Call
+| Team Member | Role | Attendance | 
+| ------------------- | ------------------- |  ------------------- | 
+| Mansi G.| Minute Taker | Present | 
+| Ryan G. | Attendee | Present |  
+| Ruawei L.| Attendee | Present |  
+| Cristian G. | Attendee | Present |  
+| Grecia O. | Attendee | Present |  
+
+## Round Table
+* Initiated implementation of changing themes
+* Working features in backend
+
+## Action Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Improve change theme feature | MG | Apr 17 | 
+| Send Profile edits by user to database | RG | Apr 17 |
+| Frontend Styling | MG, GB, CG | Apr 17 |
+| Sonarqube Integration to be improved | RL, RG | Apr 17 |
+		
+## Retrospective
+**What was successful so far?**
+* Apply on individual post
+* Change theme feature
+
+**What can be improved?**
+* Feature- Employer to get notified when applied on their post
+* Feature- Display user data on user profile
+
+
 # Meeting Minutes Template
 ## Roll Call
 | Team Member | Role | Attendance | 
@@ -249,3 +317,4 @@
 
 **What can be improved?**
 * TBD
+
