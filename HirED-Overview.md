@@ -38,6 +38,3 @@ NodeJS is an open-source JavaScript runtime environment that allows users to run
 
 # Supporting Tools
 Visual Studio Code (VSC): a streamlined code editor with extensive support for development operations such as debugging, task running, and version control.
-
-# Releases
-TBD
