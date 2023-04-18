@@ -19,7 +19,6 @@ HirED is designed to be an interactice and user-friendly platform. One of its ma
 * **Front-End Developer**: Ruawei Lin, GitHub: RoyLin0710 | **Strengths**: Previous front-end development experience
 * **Back-End Developer**: Cristian Garcia, GitHub: Kafzu | **Strengths**: Database scripting
 * **Full-Stack Developer**: Grecia Olano O'Brien, GitHub: golbr | **Strengths**: UI/UX knowledge, system analysis & design, skills, previous experience with web technologies
-* **Stakeholders**: TBD
 
 # Technology: MERN Stack
 Stack selection was based on the team's familiarity and knowledge with the technologies that are part of this specific framework.
